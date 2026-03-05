@@ -1,0 +1,310 @@
+:root {
+  --bg: #f7f6f1;
+  --surface: #ffffff;
+  --ink: #17212b;
+  --muted: #5f6b77;
+  --brand: #106d5b;
+  --brand-soft: #d7f2ec;
+  --accent: #ec8f2e;
+  --border: #e5e8eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background: #000;
+  color: #fff;
+  padding: 0.5rem;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+.container {
+  width: min(1100px, 92vw);
+  margin-inline: auto;
+}
+
+.hero {
+  background: linear-gradient(130deg, #0d5d4e 0%, #1f866f 100%);
+  color: #fff;
+  padding-bottom: 3.2rem;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  gap: 1rem;
+}
+
+.logo {
+  font-size: 1.05rem;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero-content {
+  padding-top: 1rem;
+}
+
+.eyebrow {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  opacity: 0.9;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0.25rem 0 0.6rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  max-width: 18ch;
+}
+
+.lead {
+  max-width: 720px;
+  font-size: 1.08rem;
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.alt {
+  background: #eff5f3;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.grid.three {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.grid.two {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+  box-shadow: 0 6px 18px rgba(12, 34, 58, 0.05);
+}
+
+.btn {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.68rem 1rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-top: 1.2rem;
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: #182025;
+}
+
+.btn.secondary {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.module-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.module-card h3 {
+  margin-top: 0.2rem;
+}
+
+
+.module-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.module-time {
+  margin: 0;
+}
+
+.module-section {
+  border-top: 1px dashed var(--border);
+  padding-top: 0.55rem;
+  margin-top: 0.55rem;
+}
+
+.module-section h4 {
+  margin: 0.2rem 0;
+}
+
+.module-section ul {
+  margin: 0.4rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.module-section.practice {
+  background: #f8fcfb;
+  border: 1px solid #d7e9e4;
+  border-radius: 10px;
+  padding: 0.6rem 0.7rem;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--brand-soft);
+  color: var(--brand);
+  border-radius: 6px;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.scenario .question {
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.stack {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.option-btn {
+  text-align: left;
+  background: #f9fafb;
+  border: 1px solid #d8dde2;
+  padding: 0.7rem 0.8rem;
+  border-radius: 8px;
+}
+
+.option-btn:hover,
+.option-btn:focus-visible {
+  border-color: var(--brand);
+  outline: none;
+}
+
+.feedback {
+  margin-top: 0.8rem;
+  font-weight: 600;
+}
+
+.feedback.good {
+  color: #0f6848;
+}
+
+.feedback.improve {
+  color: #9a4b00;
+}
+
+.planner-form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.planner-form label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+}
+
+input,
+select {
+  border: 1px solid #ccd3db;
+  border-radius: 8px;
+  padding: 0.6rem 0.65rem;
+  font: inherit;
+}
+
+.resource-list {
+  display: grid;
+  gap: 0.5rem;
+  padding-left: 1.2rem;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+footer {
+  background: #0f1b25;
+  color: #d5e2ef;
+  padding: 1.2rem 0;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .top-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .module-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

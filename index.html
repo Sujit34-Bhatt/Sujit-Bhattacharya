@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MatriConnect India | Maternal Health BCC Learning</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+
+    <header class="hero">
+      <nav class="top-nav container" aria-label="Primary">
+        <strong class="logo">MatriConnect India</strong>
+        <div class="nav-links">
+          <a href="#modules">Modules</a>
+          <a href="#scenario">Practice</a>
+          <a href="#planner">Planner</a>
+          <a href="#resources">Resources</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </nav>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Behaviour Change Communication (BCC)</p>
+        <h1>Learn communication skills that improve maternal health in India</h1>
+        <p class="lead">
+          A user-friendly learning space for ASHAs, ANMs, students, and NGO teams
+          to practise respectful counselling, family engagement, and practical
+          behaviour change techniques.
+        </p>
+        <div class="hero-actions">
+          <a href="#modules" class="btn primary">Start Learning</a>
+          <a href="#planner" class="btn secondary">Create Counselling Plan</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <section id="audience" class="section container">
+        <h2>Who is this for?</h2>
+        <p class="muted">Start here if you are a university student, MBBS student, budding researcher, or NGO practitioner.</p>
+        <div class="grid three">
+          <article class="card">
+            <h3>University & MBBS students</h3>
+            <p>
+              Use quick lesson cards and scripts during household counselling and village health sessions.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Budding researchers</h3>
+            <p>
+              Use module structures to build field notes, dissertation tools, and communication observation frameworks.
+            </p>
+          </article>
+          <article class="card">
+            <h3>NGO teams & programme staff</h3>
+            <p>
+              Standardise BCC messaging across teams working on ANC, nutrition,
+              delivery preparedness, and PNC.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="modules" class="section alt">
+        <div class="container">
+          <h2>Learning modules</h2>
+          <p class="muted">Filter by level to find relevant lessons quickly.</p>
+          <div class="module-toolbar card">
+            <label for="levelFilter">Filter by level</label>
+            <select id="levelFilter">
+              <option value="All">All levels</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+          <div id="moduleList" class="grid three"></div>
+        </div>
+      </section>
+
+      <section id="scenario" class="section container">
+        <h2>Conversation practice</h2>
+        <p>
+          Choose your response. You will get feedback and a score so you can improve.
+        </p>
+        <div class="card scenario">
+          <p class="question" id="scenarioQuestion"></p>
+          <div id="scenarioOptions" class="stack"></div>
+          <p id="scenarioFeedback" class="feedback" aria-live="polite"></p>
+          <p id="scenarioScore" class="muted"></p>
+        </div>
+      </section>
+
+      <section id="planner" class="section alt">
+        <div class="container">
+          <h2>Household counselling planner</h2>
+          <p class="muted">
+            Fill details to generate a personalised communication plan for your next visit.
+          </p>
+          <form id="plannerForm" class="planner-form card">
+            <label>
+              Beneficiary name
+              <input type="text" name="name" placeholder="e.g., Sangeeta" required />
+            </label>
+            <label>
+              Pregnancy stage
+              <select name="stage" required>
+                <option value="">Select stage</option>
+                <option>1st trimester</option>
+                <option>2nd trimester</option>
+                <option>3rd trimester</option>
+                <option>Postpartum (0-6 weeks)</option>
+              </select>
+            </label>
+            <label>
+              Main challenge observed
+              <select name="challenge" required>
+                <option value="">Select challenge</option>
+                <option>Missed ANC visit</option>
+                <option>Low dietary diversity</option>
+                <option>Preference for home delivery</option>
+                <option>Limited family support</option>
+              </select>
+            </label>
+            <label>
+              Preferred communication language
+              <select name="language" required>
+                <option value="">Select language</option>
+                <option>Hindi</option>
+                <option>Bengali</option>
+                <option>Marathi</option>
+                <option>Tamil</option>
+                <option>Telugu</option>
+                <option>Kannada</option>
+                <option>Other local language</option>
+              </select>
+            </label>
+            <button type="submit" class="btn primary">Generate plan</button>
+          </form>
+          <article id="planOutput" class="card hidden" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section id="resources" class="section container">
+        <h2>Quick communication toolkit</h2>
+        <div class="grid two">
+          <ul class="resource-list card">
+            <li>Use <strong>ASK-LISTEN-ADVISE-AGREE</strong> in every counselling session.</li>
+            <li>Frame messages as small, doable actions for this week.</li>
+            <li>Confirm understanding with a “teach-back” question.</li>
+            <li>End with one family-level commitment and a follow-up date.</li>
+          </ul>
+          <article class="card">
+            <h3>Important support numbers</h3>
+            <ul class="resource-list">
+              <li><strong>102/108:</strong> Ambulance services (state-dependent availability).</li>
+              <li><strong>104:</strong> Health helpline in many states.</li>
+              <li><strong>1098:</strong> Childline support services.</li>
+              <li>Save nearest PHC, CHC, and referral hospital contacts locally.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="section alt">
+        <div class="container">
+          <h2>Frequently asked questions</h2>
+          <div class="faq-list">
+            <details class="card">
+              <summary>How long should one counselling session be?</summary>
+              <p>10-15 minutes is often enough if focused on one priority behaviour.</p>
+            </details>
+            <details class="card">
+              <summary>What if family members resist ANC visits?</summary>
+              <p>Use empathy first, ask for concerns, and co-create a practical next step.</p>
+            </details>
+            <details class="card">
+              <summary>How do I make messages easier to remember?</summary>
+              <p>Use one key message + one action + one follow-up date per visit.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>Built for maternal health learning in India • Community-first communication</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
